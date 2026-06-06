@@ -1,0 +1,73 @@
+[2026-06-07 01:08:58] Secure LAN Chat Windows build started
+[2026-06-07 01:08:58] Verbose mode is enabled. GUI/Fyne first build can be slow; package names below show progress.
+[2026-06-07 01:08:58] Set SECURE_LAN_CHAT_BUILD_TRACE=1 before running this script to add go build -x command tracing.
+[2026-06-07 01:08:58] START: Run tests
+[2026-06-07 01:08:58] Command: go test -v ./...
+=== RUN   TestParseCLIArgsKnownHosts
+--- PASS: TestParseCLIArgsKnownHosts (0.00s)
+=== RUN   TestParseCLIArgsKnownHostsDefaultEmpty
+--- PASS: TestParseCLIArgsKnownHostsDefaultEmpty (0.00s)
+PASS
+ok  	secure-lan-chat/cmd/secure-lan-chat	0.444s
+?   	secure-lan-chat/cmd/secure-lan-chat-gui	[no test files]
+?   	secure-lan-chat/internal/appcore	[no test files]
+=== RUN   TestEncryptorUsesStandardChaChaNonceSize
+--- PASS: TestEncryptorUsesStandardChaChaNonceSize (0.00s)
+=== RUN   TestDecryptWrongNonceLengthReturnsError
+--- PASS: TestDecryptWrongNonceLengthReturnsError (0.00s)
+PASS
+ok  	secure-lan-chat/internal/crypto	(cached)
+=== RUN   TestEncryptDecryptPrivateKey
+--- PASS: TestEncryptDecryptPrivateKey (0.10s)
+=== RUN   TestIdentityPrivateKeyEncryptionUsesXChaChaNonceSize
+--- PASS: TestIdentityPrivateKeyEncryptionUsesXChaChaNonceSize (0.05s)
+=== RUN   TestDecryptWithWrongPassphraseFails
+--- PASS: TestDecryptWithWrongPassphraseFails (0.09s)
+=== RUN   TestEncryptedIdentityJSONOmitsPrivateKey
+--- PASS: TestEncryptedIdentityJSONOmitsPrivateKey (0.04s)
+=== RUN   TestFingerprintStable
+--- PASS: TestFingerprintStable (0.00s)
+=== RUN   TestMigrationCreatesEncryptedIdentity
+Migrated legacy identity to encrypted version 3 and backed up old file to C:\Users\18103\AppData\Local\Temp\TestMigrationCreatesEncryptedIdentity2300413436\001\identity.json.bak
+--- PASS: TestMigrationCreatesEncryptedIdentity (0.10s)
+=== RUN   TestKnownHostsUnknownAndVerify
+--- PASS: TestKnownHostsUnknownAndVerify (0.00s)
+=== RUN   TestKnownHostsVerifyKnownMatch
+--- PASS: TestKnownHostsVerifyKnownMatch (0.00s)
+=== RUN   TestKnownHostsVerifyMismatch
+--- PASS: TestKnownHostsVerifyMismatch (0.00s)
+=== RUN   TestKnownHostsVerifyPublicKeyMismatch
+--- PASS: TestKnownHostsVerifyPublicKeyMismatch (0.00s)
+=== RUN   TestKnownHostsCustomPathsAreIndependent
+--- PASS: TestKnownHostsCustomPathsAreIndependent (0.01s)
+=== RUN   TestKnownHostsSaveCreatesParentDirectory
+--- PASS: TestKnownHostsSaveCreatesParentDirectory (0.01s)
+PASS
+ok  	secure-lan-chat/internal/identity	0.860s
+=== RUN   TestComputeAuthenticationCodeConsistency
+--- PASS: TestComputeAuthenticationCodeConsistency (0.00s)
+=== RUN   TestComputeAuthenticationCodeClientServerViewsMatch
+--- PASS: TestComputeAuthenticationCodeClientServerViewsMatch (0.00s)
+PASS
+ok  	secure-lan-chat/internal/protocol	(cached)
+=== RUN   TestEncryptMessageDoesNotPanicAndDecrypts
+--- PASS: TestEncryptMessageDoesNotPanicAndDecrypts (0.00s)
+PASS
+ok  	secure-lan-chat/internal/session	(cached)
+?   	secure-lan-chat/internal/transport	[no test files]
+[2026-06-07 01:09:01] END: Run tests exit=0 elapsed=00:00:02.8461043
+[2026-06-07 01:09:01] Removing existing dist directory: D:\code\secure-lan-chat\dist
+[2026-06-07 01:09:01] Created dist directory: D:\code\secure-lan-chat\dist
+[2026-06-07 01:09:01] START: Build CLI executable
+[2026-06-07 01:09:01] Command: go build -v -ldflags -s -w -o D:\code\secure-lan-chat\dist\secure-lan-chat-cli.exe ./cmd/secure-lan-chat
+secure-lan-chat/cmd/secure-lan-chat
+[2026-06-07 01:09:02] END: Build CLI executable exit=0 elapsed=00:00:01.1808374
+[2026-06-07 01:09:02] START: Build GUI executable
+[2026-06-07 01:09:02] Command: go build -v -ldflags -s -w -H=windowsgui -o D:\code\secure-lan-chat\dist\secure-lan-chat-gui.exe ./cmd/secure-lan-chat-gui
+secure-lan-chat/cmd/secure-lan-chat-gui
+[2026-06-07 01:09:07] END: Build GUI executable exit=0 elapsed=00:00:04.9448113
+[2026-06-07 01:09:07] Copying user docs
+[2026-06-07 01:09:07] Generating helper .bat files in dist
+[2026-06-07 01:09:07] Dist package created at: D:\code\secure-lan-chat\dist
+[2026-06-07 01:09:07] Files in dist:
+[2026-06-07 01:09:07] Build complete. Log saved to: D:\code\secure-lan-chat\build_windows.log

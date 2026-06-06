@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "username": "bob",
+  "publicKey": "FDebnvfmijHcdfgJS65lPFYcl32/YaGQXWeHWikM+Yo=",
+  "encryptedPrivateKey": "dkCMa3CayTgZU+3MnziBclW4/it2MM2pV5qPEVeeOn7qwAt96fQ3/grg1bBehgO5E5Q00LxpI6asxiQWmtNr8GLveDYogrukq1eHawctLI8=",
+  "kdf": {
+    "name": "argon2id",
+    "salt": "vvsvc07Sl0HSfzsBOXrsZw==",
+    "time": 3,
+    "memoryKiB": 65536,
+    "threads": 4,
+    "keyLen": 32
+  },
+  "aead": {
+    "name": "xchacha20-poly1305",
+    "nonce": "4p4xa08pfrWZrS+i2sZZ4+XpoL7E2RTW"
+  },
+  "createdAt": "2026-06-06T17:10:10Z"
+}

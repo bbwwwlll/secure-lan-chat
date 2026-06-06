@@ -1,0 +1,14 @@
+[
+  {
+    "username": "bob",
+    "fingerprint": "091f:075e:4fd0:37e2:1d8a:0e96:e153:d774",
+    "publicKey": "FDebnvfmijHcdfgJS65lPFYcl32/YaGQXWeHWikM+Yo=",
+    "firstSeen": "2026-06-06T17:10:20Z"
+  },
+  {
+    "username": "arima",
+    "fingerprint": "6453:182c:b00f:0ad8:4b9a:810d:79bb:b967",
+    "publicKey": "M4UH/BzXUztarzBvULMqEhmiazxW0KEO5bBztFXf078=",
+    "firstSeen": "2026-06-06T17:58:27Z"
+  }
+]

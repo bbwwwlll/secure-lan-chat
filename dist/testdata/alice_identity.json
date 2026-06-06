@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "username": "alice",
+  "publicKey": "wErcTw1Vt4MQsnqOfyKye0an1TmRGs3jo/H4xPsDK/U=",
+  "encryptedPrivateKey": "zlSfSlu2vUgFDGPZN8UBgBBg9yAg0aSUraXFGgRKfsjJW4U4CtPtu2A2NXhbMgub9TbrNX1FlA0RV4dbEz1Zk98K4b5r3zuSbrtfBWxgxuQ=",
+  "kdf": {
+    "name": "argon2id",
+    "salt": "nMiP6FYGiGo2MdyBOhHz2w==",
+    "time": 3,
+    "memoryKiB": 65536,
+    "threads": 4,
+    "keyLen": 32
+  },
+  "aead": {
+    "name": "xchacha20-poly1305",
+    "nonce": "9bizGNF0rSrhCt8e4h+QdM7KzkppE99r"
+  },
+  "createdAt": "2026-06-06T17:09:54Z"
+}
